@@ -1,0 +1,136 @@
+body {
+    background-color: #f4f4f9;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+} 
+
+header {
+    background-color: #292929;
+    color: white;
+    text-align: center;
+    padding: 25px;
+} 
+
+header h1 {
+    color: #ff4b4b;
+    font-size: 35px;
+} 
+
+nav {
+    margin-top: 20px;
+} 
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+} 
+
+nav a:hover {
+    color: #ff4b4b;
+} 
+
+main {
+    width: 85%;
+    margin: auto;
+} 
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+} 
+
+h2 {
+    color: #e63946;
+    text-align: center;
+} 
+
+.meme-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+} 
+
+.meme-card {
+    background-color: #fff0f0;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+} 
+
+.meme-card img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 8px;
+} 
+
+.meme-card h3 {
+    color: #292929;
+} 
+
+form {
+    max-width: 500px;
+    margin: auto;
+} 
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+} 
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 7px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+} 
+
+textarea {
+    height: 100px;
+} 
+
+button {
+    background-color: #e63946;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin-top: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+} 
+
+button:hover {
+    background-color: #b51f2b;
+} 
+
+footer {
+    background-color: #292929;
+    color: white;
+    text-align: center;
+    padding: 20px;
+} 
+
+@media screen and (max-width: 600px) {
+    main {
+        width: 94%;
+    } 
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    } 
+
+    header h1 {
+        font-size: 27px;
+    }
+}
